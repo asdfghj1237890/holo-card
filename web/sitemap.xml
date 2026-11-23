@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://holocardgame-meta.github.io/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://holocardgame-meta.github.io/zh-TW/"/>
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://holocardgame-meta.github.io/zh-TW/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://holocardgame-meta.github.io/zh-TW/"/>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://holocardgame-meta.github.io/ja/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://holocardgame-meta.github.io/zh-TW/"/>
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://holocardgame-meta.github.io/en/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://holocardgame-meta.github.io/zh-TW/"/>
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://holocardgame-meta.github.io/fr/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://holocardgame-meta.github.io/zh-TW/"/>
@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://holocardgame-meta.github.io/es/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://holocardgame-meta.github.io/zh-TW/"/>
@@ -75,9 +75,51 @@
   </url>
   <url>
     <loc>https://holocardgame-meta.github.io/deck/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-nene-momosuzu/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-azki/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-ouro-kronii/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-haato-akai/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-mio-ogami/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-vestia-zeta/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-watame/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-hakui-koyori/</loc>
@@ -296,24 +338,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-mori-calliope/</loc>
-    <lastmod>2025-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-kureiji-ollie/</loc>
-    <lastmod>2025-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-murasaki-shion/</loc>
-    <lastmod>2025-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://holocardgame-meta.github.io/deck/recommended-deck-sakamata-chloe/</loc>
     <lastmod>2025-11-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -333,6 +357,12 @@
   </url>
   <url>
     <loc>https://holocardgame-meta.github.io/deck/recommended-deck-shirakami-fubuki/</loc>
+    <lastmod>2025-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-mori-calliope/</loc>
     <lastmod>2025-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -428,6 +458,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-kanade-otonose/</loc>
+    <lastmod>2026-06-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-inanis/</loc>
     <lastmod>2026-06-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -464,48 +500,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-nene-momosuzu/</loc>
-    <lastmod>2026-03-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-azki/</loc>
-    <lastmod>2026-03-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-ouro-kronii/</loc>
-    <lastmod>2026-03-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-haato-akai/</loc>
-    <lastmod>2026-03-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-mio-ogami/</loc>
-    <lastmod>2026-03-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-vestia-zeta/</loc>
-    <lastmod>2026-03-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-watame/</loc>
-    <lastmod>2026-03-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-okayu/</loc>
     <lastmod>2025-09-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -514,6 +508,12 @@
   <url>
     <loc>https://holocardgame-meta.github.io/deck/recommended-deck-introduction-nerissa/</loc>
     <lastmod>2025-09-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://holocardgame-meta.github.io/deck/recommended-deck-murasaki-shion/</loc>
+    <lastmod>2025-08-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
