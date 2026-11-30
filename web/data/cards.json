@@ -25954,6 +25954,41 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP06/hBP03-057_02_C.png"
   },
   {
+    "image": "cardListImages/hBP03/hBP03-057_P_02.png",
+    "name": "ロボ子さん",
+    "type": "成員",
+    "tag": "#JP / #0期生 / #シューター",
+    "product": "PR卡",
+    "color": "紫",
+    "hp": 100,
+    "bloom": "Debut",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_null.png"
+      ],
+      "name": "はろーぼー！",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員沒有張數限制",
+      "ja": "このメンバーに枚数制限はない。\n",
+      "en": "There is no limit to the number of this Member.",
+      "fr": "Ce membre n'a pas de limite de nombre.",
+      "es": "Este Miembro no tiene límite de cantidad."
+    },
+    "id": "hBP03-057",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP03/hBP03-057_P_02.png"
+  },
+  {
     "image": "cardListImages/hBP03/hBP03-058_C.png",
     "name": "ロボ子さん",
     "type": "成員",
@@ -64665,6 +64700,44 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP08/hBP08-062_U.png"
   },
   {
+    "image": "cardListImages/hBP08/hBP08-062_P.png",
+    "name": "鷹嶺ルイ",
+    "type": "成員",
+    "tag": "#JP / #秘密結社holoX / #トリ / #お酒",
+    "product": "PR卡",
+    "color": "紫",
+    "hp": 130,
+    "bloom": "Debut",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "ダウンさせられる覚悟",
+      "effect": {
+        "zh-TW": "可以將自己的1張手牌放到存檔區：從自己的牌組將1張特殊規則為「這個成員沒有張數限制」的Debut成員放到舞台上。將牌組重新洗牌。",
+        "ja": "自分手札を1枚、アーカイブに置くことができる。自分のデッキから「このメンバーは枚数制限がない」という特殊ルールを持つDebutメンバーを1枚、ステージに出す。デッキをシャッフルする。\n",
+        "en": "Can send 1 card from your Hand to your Archive: Put 1 Debut Member from your Deck onto the Stage with the special rule \"There is no limit to the number of this Member.\" Shuffle your Deck.",
+        "fr": "Vous pouvez placer 1 carte de votre main dans votre Archive : Placez un membre Debut avec la règle spéciale \"Ce membre n'a pas de limite de nombre\" de votre Deck sur la scène. Mélangez votre Deck.",
+        "es": "Puedes poner 1 carta de tu Mano en tu Archivo: Pon 1 miembro Debut con la regla especial \"No hay límite de cantidad para este miembro\" de tu Mazo en tu escenario. Baraja tu Mazo."
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_null.png"
+      ],
+      "name": "ダウンさせる意志",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP08-062",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP08/hBP08-062_P.png"
+  },
+  {
     "image": "cardListImages/hBP08/hBP08-063_C.png",
     "name": "鷹嶺ルイ",
     "type": "成員",
@@ -69595,6 +69668,44 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hBP09-032_C.png"
   },
   {
+    "image": "cardListImages/hBP09/hBP09-032_P.png",
+    "name": "大神ミオ",
+    "type": "成員",
+    "tag": "#JP / #ゲーマーズ / #ケモミミ / #料理",
+    "product": "PR卡",
+    "color": "綠",
+    "hp": 100,
+    "bloom": "Debut",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "黒髪のケモミミ少女",
+      "effect": {
+        "zh-TW": "可以展示自己手牌的1張吉祥物或粉絲並放回牌組上方：將自己吶喊牌組上方的1張牌發送給自己標示#ゲーマーズ的成員。",
+        "ja": "自分の手札からマスコットまたはファンを1枚公開し、デッキの上に戻すことができる：自分の吶喊デッキの上からカードを1枚、自分の#ゲーマーズのメンバーに移す。\n",
+        "en": "You can reveal 1 Mascot or Fan from your Hand and return it to the top of your Deck: Send 1 card from the top of your Cheer Deck to a Member you control with the #Gamers marker.\n",
+        "fr": "[Vous pouvez montrer 1 mascotte ou fan de votre main et la remettre sur le dessus de votre deck] Envoyez la carte du dessus de votre deck d'encouragement à votre membre marqué #Gamers.",
+        "es": "Puedes mostrar 1 Mascota o Fan de tu Mano y devolverlo al tope de tu Mazo: Envía la carta superior de tu Mazo Cheer a un miembro con la etiqueta #ゲーマーズ.\n"
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_green.png"
+      ],
+      "name": "いってみぉーん",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP09-032",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hBP09-032_P.png"
+  },
+  {
     "image": "cardListImages/hBP09/hBP09-033_U.png",
     "name": "大神ミオ",
     "type": "成員",
@@ -71628,6 +71739,51 @@
     "extra": null,
     "id": "hBP09-060",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hBP09-060_U.png"
+  },
+  {
+    "image": "cardListImages/hBP09/hBP09-060_P.png",
+    "name": "ムーナ・ホシノヴァ",
+    "type": "成員",
+    "tag": "#ID / #ID1期生 / #歌",
+    "product": "PR卡",
+    "color": "藍",
+    "hp": 140,
+    "bloom": "1st",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "大人びた大学生",
+      "effect": {
+        "zh-TW": "查看自己牌組上方的3張牌。展示1張標示#ID1期生的成員並加入手牌。其餘依照喜歡的順序放回牌組下方。",
+        "ja": "自分のデッキの上から3枚のカードを見る。その中から#ID1期生 のメンバーを1枚公開し、手札に加える。残りを好きな順番でデッキの下に戻す。",
+        "en": "Look at the top 3 cards of your Deck. Reveal 1 Member marked #ID Generation 1 and add it to your Hand. Place the rest at the bottom of your Deck in any order.",
+        "fr": "Regardez les 3 cartes du dessus de votre Deck. Montrez 1 membre marqué #ID 1ère Génération et ajoutez-le à votre Main. Placez le reste en bas de votre Deck dans l'ordre de votre choix.",
+        "es": "Mira las 3 cartas superiores de tu mazo. Muestra 1 miembro con la etiqueta #ID1期生 y añádelo a tu mano. Coloca el resto en la parte inferior de tu mazo en el orden que prefieras.\n"
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_blue.png",
+        "icons/arts_blue.png"
+      ],
+      "name": "今日はお姉さんモード",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "給予對手的中心成員與聯動成員10點特殊傷害。",
+        "ja": "相手のセンターメンバーとコラボメンバー１人に１０点のSPスキルダメージを与える。",
+        "en": "Deal 10 SP damage to your opponent's Center Member and Collab Member.",
+        "fr": "Infligez 10 dégâts spéciaux au Membre au Centre de l'adversaire et au Membre Collab.",
+        "es": "Inflige 10 de daño especial al miembro central y Collab del oponente."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP09-060",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hBP09-060_P.png"
   },
   {
     "image": "cardListImages/hBP09/hBP09-061_R.png",
@@ -74034,11 +74190,11 @@
     "tag": null,
     "product": "補充包「ボリュームヴォルテックス (hBP09)」",
     "supportEffect": {
-      "zh-TW": "自己的主推為「AZKi」或「風真いろは」，且自己的成員在上個對手回合中沒有被擊倒才能使用。\n\n從自己的牌組將1張1st「AZKi」與1張1st「風真いろは」放到舞台上。將牌組重新洗牌。\n\nLIMITED：每個回合只能使用一張。",
-      "ja": "自分の推しが「AZKi」または「風真いろは」で、自分のメンバーが前プレイヤーのターンの間ダウンしていなかったなら使用できる。\n自分のデッキから1st「AZKi」と1st「風真いろは」を1枚ずつステージに出す。その後、デッキをシャッフルする。\n\nLIMITED：このカードは各ターンに1枚しか使用できない。\n",
-      "en": "Can only be used if your Oshi is \"AZKi\" or \"Kazama Iroha\", and none of your Members were Downed during your opponent's last turn.\n\nPlace 1 \"AZKi\" 1st and 1 \"Kazama Iroha\" 1st from your Deck onto the Stage. Shuffle your Deck.\n\nLIMITED: You can only use one of these per turn.",
-      "fr": "Utilisable uniquement si votre Oshi est \"AZKi\" ou \"Amane Kanata\", et si aucun de vos Membres n'a été K.O. durant le tour précédent de l'adversaire.\n\nPlacez 1 \"AZKi\" 1st et 1 \"Amane Kanata\" 1st de votre Deck sur la Scène. Mélangez votre Deck.\n\nLIMITED : Vous ne pouvez utiliser qu'une seule carte par tour.\n",
-      "es": "Solo puedes usar esto si tu Oshi es \"AZKi\" o \"Hoshiguma Iroha\", y ningún Miembro tuyo fue K.O. durante el turno anterior del oponente.\n\nColoca 1 \"AZKi\" Debut y 1 \"Hoshiguma Iroha\" Debut de tu Mazo en el Escenario. Baraja tu Mazo.\n\nLIMITED: Solo puedes usar una por turno.\n"
+      "zh-TW": "自己的主推為「AZKi」或「風真いろは」，且自己的成員在上個對手回合中被擊倒才能使用。\n\n從自己的牌組將1張1st「AZKi」與1張1st「風真いろは」放到舞台上。將牌組重新洗牌。\n\nLIMITED：每個回合只能使用一張。",
+      "ja": "自分の推しが「AZKi」または「風真いろは」で、かつ自分のメンバーが前ターンの相手のターン中にダウンしていた場合にしか使用できない。\n自分のデッキから1st「AZKi」と1st「風真いろは」を1枚ずつ舞台に置く。その後デッキをシャッフルする。\nLIMITED：各ターンに1枚しか使用できない。",
+      "en": "Can only be used if your Oshi is \"AZKi\" or \"Kazama Iroha\", and a Member you control was Downed during your opponent's last turn.\n\nPlace 1 \"AZKi 1st\" and 1 \"Kazama Iroha 1st\" from your Deck onto the Stage. Shuffle your Deck.\n\nLIMITED: You can only use this once per turn.",
+      "fr": "Ne peut être utilisé que si votre Oshi est « AZKi » ou « Kazama Iroha » et qu'un Membre de votre camp a été mis K.O. durant le tour de votre adversaire.\n\nPlacez 1 « AZKi » 1st et 1 « Kazama Iroha » 1st de votre Deck sur la Scène. Mélangez votre Deck.\n\nLIMITED : Vous ne pouvez utiliser qu'une seule carte par tour.",
+      "es": "Solo puede usarse si tu Oshi es \"AZKi\" o \"Kazama Iroha\", y si un Miembro tuyo fue K.O. durante el turno anterior del oponente.\n\nColoca 1 \"AZKi\" 1st y 1 \"Kazama Iroha\" 1st de tu Mazo en el Escenario. Baraja tu Mazo.\n\nLIMITED: Solo puedes usar una por turno."
     },
     "id": "hBP09-091",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hBP09-091_U.png"
